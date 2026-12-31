@@ -1,155 +1,94 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Jura&weight=600&size=40&duration=2000&pause=4000&color=6CC644&background=FFFFFF00&width=1450&height=70&lines=Commit+may+not+be+visible!+But+don't+worry%2C+I+write+code+every+day.+%F0%9F%92%9A)](https://git.io/typing-svg)
+<p>
+  <a href="https://iamsaadmehmood.com">
+    <img src="assets/banner.svg" alt="Saad Mehmood, full-stack and mobile developer" width="100%">
+  </a>
+</p>
 
+I build mobile apps, web apps and the APIs behind them, mostly with React Native, Flutter, Next.js and NestJS. I write code every day, though much of it lives in private repositories.
 
+**[See my portfolio](https://iamsaadmehmood.com)**, or reach me by [email](mailto:saad.mahmood.904@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/iamsaadMehmood/).
 
-<div align="center">
-  <h1> Hey! <img  alt="reddit" width="45px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/gifs/hy.gif"/>,  I'm...</h1>
-  <p>
-    <a href="https://iamsaadmehmood.com">
-      <img src = "https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/MyName.svg">
-      <!-- <p align="middle"> <img src="https://komarev.com/ghpvc/?username=iamsaadMehmood&label=Profile%20views&color=db7093&style=plastic"   alt="iamsaadMehmood" /> </p> -->
-    </a>
-  </p>
+## Featured work
 
-![Profile Views](https://komarev.com/ghpvc/?username=iamsaadMehmood&color=green)
-![GitHub Stars](https://img.shields.io/github/stars/iamsaadMehmood?style=social)
-![GitHub Followers](https://img.shields.io/github/followers/iamsaadMehmood?style=social)
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://app.orbitsocialapp.com/"><img src="assets/projects/orbit-social.png" alt="Orbit Social" width="100%"></a>
+      <h3><a href="https://app.orbitsocialapp.com/">Orbit Social</a></h3>
+      <p>Find local events, hangouts and places near you, or host your own. I've been a senior full-stack developer here since January 2026, building the web and mobile apps.</p>
+      <p><sub>React, React Native, Node.js, Supabase, TypeScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/us/app/leap-ai/id6753354933"><img src="assets/projects/leap.jpg" alt="Leap.ai" width="100%"></a>
+      <h3><a href="https://apps.apple.com/us/app/leap-ai/id6753354933">Leap.ai</a></h3>
+      <p>A trusted network for business opportunities. Professionals use structured offers, credible profiles and real-time messaging to judge fit and close deals.</p>
+      <p><sub>React Native, Node.js, Express, OpenAI, Firebase</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/us/app/diggy-app/id6639621300"><img src="assets/projects/diggy.png" alt="Diggy.app" width="100%"></a>
+      <h3><a href="https://apps.apple.com/us/app/diggy-app/id6639621300">Diggy.app</a></h3>
+      <p>Fleet management for owners of yellow equipment, with live insights, predictive maintenance and an offline mode. Used by 1,000+ people.</p>
+      <p><sub>React Native, TypeScript, Redux, Firebase</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/us/app/beautypass/id1169483314"><img src="assets/projects/beautypass.png" alt="Beautypass" width="100%"></a>
+      <h3><a href="https://apps.apple.com/us/app/beautypass/id1169483314">Beautypass</a></h3>
+      <p>An invite-only community where models from verified agencies get offers and experiences in exchange for posting content. Used by 10,000+ people.</p>
+      <p><sub>React Native, TypeScript, GraphQL</sub></p>
+    </td>
+  </tr>
+</table>
 
-### <img align="left" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/gifs/developer.gif" height="31px" /> `Here's my Intro:`
-- 🔭 &nbsp;I’m currently working on <b>React, NextJS, React Native, Flutter, NodeJS, and NestJS Projects.</b>
-- 🌱 &nbsp;I’m currently learning Python, FastAPI and Golang.
-- 🏆 &nbsp; Colaborator in npm packages react-native-datetimepicker, react-native-azure-auth.
-- 🔖 Check out my Portfolio <a href ="https://iamsaadmehmood.com/" target="_blank" >here</a>.
-- ⚡ &nbsp;Fun fact: I :heart: :cat:s and PS Gaming
-<br/>
+## Open source
 
-### 🤝🏻 &ensp;  `Wanna Connect? I'm here:`
+I'm a collaborator on two React Native packages:
 
-&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/iamsaadMehmood/">
-  <img align="center" alt="LinkedIn" width="30px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/linkedin.svg" />
-</a>
-&nbsp;&nbsp;<a href="https://twitter.com/iamsaadMehmood">
-  <img align="center" alt="Twitter" width="30px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/twitter.svg"/>
-</a>
-&nbsp;&nbsp;<a href="https://stackoverflow.com/users/16981415/saad-mehmood">
-  <img align="center" alt="stack overflow" width="30px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/stack-overflow.svg"/>
-</a>
-&nbsp;&nbsp;<a href="https://www.reddit.com/user/real_warriorex">
-  <img align="center" alt="reddit" width="35px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/reddit.svg"/>
-</a>
-&nbsp;&nbsp;<a href="mailto:saad.mahmood.904@gmail.com">
-  <img align="center" alt="gmail" width="35px" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/gmail.svg"/>
-</a>
+- [**react-native-datetimepicker**](https://github.com/react-native-datetimepicker/datetimepicker), the native date and time picker for iOS, Android and Windows
+- [**react-native-azure-auth**](https://github.com/vmurin/react-native-azure-auth), Azure AD sign-in for React Native apps
 
-<br /> 
+## What I work with
 
-<!-- Tech Stack -- Starts -->
-### <img align="left" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/gifs/techStack.gif" height="31px"> `Tech Stack:`
+<table>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img src="assets/icons/react-native.svg" width="24" align="absmiddle" alt="">&nbsp;React&nbsp;Native &emsp;
+      <img src="assets/icons/flutter.svg" width="24" align="absmiddle" alt="">&nbsp;Flutter &emsp;
+      <img src="assets/icons/firebase.svg" width="24" align="absmiddle" alt="">&nbsp;Firebase
+    </td>
+  </tr>
+  <tr>
+    <td><b>Web</b></td>
+    <td>
+      <img src="assets/icons/typescript.svg" width="24" align="absmiddle" alt="">&nbsp;TypeScript &emsp;
+      <img src="assets/icons/react.svg" width="24" align="absmiddle" alt="">&nbsp;React &emsp;
+      <img src="assets/icons/nextdotjs.svg" width="24" align="absmiddle" alt="">&nbsp;Next.js &emsp;
+      <img src="assets/icons/stripe.svg" width="24" align="absmiddle" alt="">&nbsp;Stripe
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="assets/icons/nodedotjs.svg" width="24" align="absmiddle" alt="">&nbsp;Node.js &emsp;
+      <img src="assets/icons/nestjs.svg" width="24" align="absmiddle" alt="">&nbsp;NestJS &emsp;
+      <img src="assets/icons/socketdotio.svg" width="24" align="absmiddle" alt="">&nbsp;Socket.io &emsp;
+      <img src="assets/icons/supabase.svg" width="24" align="absmiddle" alt="">&nbsp;Supabase
+    </td>
+  </tr>
+  <tr>
+    <td><b>Learning</b></td>
+    <td>
+      <img src="assets/icons/python.svg" width="24" align="absmiddle" alt="">&nbsp;Python &emsp;
+      <img src="assets/icons/fastapi.svg" width="24" align="absmiddle" alt="">&nbsp;FastAPI &emsp;
+      <img src="assets/icons/go.svg" width="24" align="absmiddle" alt="">&nbsp;Go
+    </td>
+  </tr>
+</table>
 
-- Languages and Frameworks
+## Work with me
 
-<div gap='4 4'>
-  
-  &ensp;![image](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-  ![image](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=blue)
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-  ![image](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=blue)
-  ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-  ![image](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=blue)
-  ![image](https://img.shields.io/badge/Node.JS-000000?style=for-the-badge&logo=node.js&logoColor=026e00)
-  ![image](https://img.shields.io/badge/Nest.js-000000?style=for-the-badge&logo=nestjs&logoColor=ea2845)
-  ![image](https://img.shields.io/badge/Socket.io-000000?style=for-the-badge&logo=socket.io&logoColor=ea2845)
-  ![image](https://img.shields.io/badge/Stripe-000000?style=for-the-badge&logo=stripe&logoColor=ea2845)
-  ![image](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=Flutter&logoColor=4285F4)
-  ![image](https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=00599C)
-  ![image](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-  ![image](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=009688)
-  ![image](https://img.shields.io/badge/Firebase-000000?style=for-the-badge&logo=firebase&logoColor=F57C00)
-  ![image](https://img.shields.io/badge/POSTMAN-000000?style=for-the-badge&logo=postman&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-  ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-  ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-  ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react)
+I'm open to building or maintaining mobile apps, web apps and REST APIs. [Send me an email](mailto:saad.mahmood.904@gmail.com) with what you have in mind.
 
-  ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-  ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-  
-</div>
-
-
-<!-- - Cloud and Hosting services
-
-  ![image](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-  ![image](https://img.shields.io/badge/netlify-000000?style=for-the-badge&logo=netlify&logoColor=31c9c9)
-
-- Backend Frameworks
-
-  ![image](https://img.shields.io/badge/Nest.js-000000?style=for-the-badge&logo=nestjs&logoColor=red)
-  ![image](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-- Database
-
-  <img alt="Firebase" src ="https://img.shields.io/badge/Firebase-%2307405e.svg?&style=for-the-badge&logo=firebase&logoColor=white"/>
-  <img alt="MongoDB" src ="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
--->
- ## 👯 I’m open to collaborate on
-
-- For developing or maintaining projects related to **Mobile Apps**.
-- For developing or maintaining projects related to **Web Apps**.
-- Building or maintaining **Restful APIs for Apps**. 
-
-### <img align="left" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/gifs/graphUp.gif" height="31px"> `See the Status here:`
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=iamsaadMehmood&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=iamsaadMehmood&theme=dark&hide_border=false)
-
-
-
-
-
-</div>
-
-## ⚙️ GitHub Analytics
-
-<div align="center">
-
-![](https://github-readme-stats-theta-ten-57.vercel.app/api/top-langs/?username=iamsaadMehmood&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamsaadMehmood&theme=react)
-
-</div>
-
-
-
----
-
-## 🏆 GitHub Profile Trophy
-
-![](https://github-profile-trophy-silk-six.vercel.app/?username=iamsaadMehmood&column=8&theme=darkhub&no-frame=true&no-bg=true)
-
-### <img align="left" src="https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/gifs/graphUp.gif" height="31px"> `GitHub Stats:`
-
-<div align="center">
-
-![Saad's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=iamsaadMehmood&theme=react&hide_border=true)
-
-  
-
-</div>
-
-<!-- ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="25" height="25" /> Contribution Graph
-
-<div align="center">
-  
-![Snake](https://raw.githubusercontent.com/hasanRafi2002/hasanRafi2002/output/dist/github-snake.svg)
-</div> -->
-
-
-
-<a href="https://iamsaadmehmood.com/">
-  <img align="middle" src = "https://raw.githubusercontent.com/iamsaadMehmood/iamsaadMehmood/main/assets/bottomFooter.svg">
-</a>
+Away from work, it's cats and PlayStation. I'm also on [Stack Overflow](https://stackoverflow.com/users/16981415/saad-mehmood), [Twitter](https://twitter.com/iamsaadMehmood), [Instagram](https://www.instagram.com/imsaadmehmood/) and [Reddit](https://www.reddit.com/user/real_warriorex).
